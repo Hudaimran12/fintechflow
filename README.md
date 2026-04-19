@@ -26,8 +26,8 @@ All data is stored in-memory on the server (no database used).
 
 | Service | URL |
 |---------|-----|
-| Frontend (Vercel) | `https://your-app.vercel.app` |
-| Backend (Render) | `https://your-api.onrender.com` |
+| Frontend (Vercel) | `https://fintechflow-sigma.vercel.app/` |
+| Backend (Render) | `i AM NOT ABLE TO DEPLOY` |
 
 
 ---
@@ -187,8 +187,8 @@ fintechflow/
 
 ## 📝 Submission Links
 
-**GitHub Repository URL:** ___________________________________________
+**GitHub Repository URL:** 'https://github.com/Hudaimran12/fintechflow'
 
-**Frontend Live URL:** ___________________________________________
+**Frontend Live URL:** 'https://fintechflow-sigma.vercel.app/'
 
 **Backend Live URL:** ___________________________________________
